@@ -1,0 +1,19 @@
+# Allowlist: ignore everything, then allow the skill's own paths
+*
+!.gitignore
+!.gitattributes
+!README.md
+!LICENSE
+!SKILL.md
+!references/
+!references/**
+!evals/
+!evals/**
+# Deny secrets and caches again, even inside allowed folders
+.env*
+*.pem
+*.key
+id_rsa*
+**/secrets.*
+**/credentials.*
+**/__pycache__/
